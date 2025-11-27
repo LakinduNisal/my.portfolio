@@ -1,0 +1,96 @@
+.contact {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    background: radial-gradient(circle at center, rgba(255, 193, 7, 0.05) 0%, transparent 70%),
+        var(--bg-color);
+    padding-top: 100px;
+}
+
+.heading {
+    text-align: center;
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    text-align: center;
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    color: var(--text-color);
+    opacity: 0.8;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 3rem;
+    animation: fade-in 0.8s ease-out;
+}
+
+.formGroup {
+    margin-bottom: 2rem;
+}
+
+.label {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+}
+
+.input,
+.textarea {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--card-border);
+    background: var(--card-bg);
+    color: var(--text-color);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.input:focus,
+.textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    background: var(--card-hover);
+    box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.1);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+    color: var(--text-color);
+    opacity: 0.5;
+}
+
+.textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+button[type="submit"] {
+    width: 100%;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .form {
+        padding: 2rem;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+}

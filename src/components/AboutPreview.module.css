@@ -1,0 +1,45 @@
+.aboutPreview {
+    background: radial-gradient(circle at bottom right, rgba(255, 193, 7, 0.05) 0%, transparent 60%),
+        var(--bg-color);
+}
+
+.content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 3rem;
+    animation: fade-in 0.8s ease-out;
+}
+
+.heading {
+    font-size: 2.5rem;
+    font-family: var(--font-heading);
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+}
+
+.text {
+    font-size: 1.2rem;
+    font-family: var(--font-body);
+    color: var(--text-color);
+    opacity: 0.9;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.heading::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+    margin: 10px auto 0;
+}
+
+.text {
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+    color: #ccc;
+    line-height: 1.8;
+}

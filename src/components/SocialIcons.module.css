@@ -1,0 +1,27 @@
+.socialIcons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.iconLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.iconLink:hover {
+    transform: translateY(-5px) scale(1.1);
+    background: linear-gradient(135deg, var(--accent-color), var(--secondary-accent));
+    color: #1F2128;
+    box-shadow: 0 8px 25px rgba(255, 193, 7, 0.4);
+    border-color: transparent;
+}
